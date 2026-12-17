@@ -3,9 +3,10 @@
 
 ## Datos del estudiante
 
-- **Nombre:** Paul [Apellidos]
-- **Matrícula:** [Tu matrícula]
+- **Nombre:** Paul Francisco Santana Alemam
+- **Matrícula:** 2026-1834
 - **Universidad:** Universidad Central del Este (UCE)
+- **Maestro:** Gamalier Reyes del Carmen
 
 ## Descripción
 
